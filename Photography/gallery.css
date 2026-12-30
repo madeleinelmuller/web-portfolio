@@ -26,3 +26,16 @@
 .photograph-camera { margin: 0 0 16px; padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,.25); }
 .photograph-camera-label { display: block; margin-bottom: 6px; font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #f6b5a8; }
 .photograph-camera h2 { margin: 0; font-family: inherit; font-size: clamp(24px, 4vw, 36px); line-height: 1.2; font-weight: 700; letter-spacing: -.02em; overflow-wrap: anywhere; }
+
+/* New gallery media: preserve existing card treatment and expose straightforward downloads. */
+.photography-media-note { padding: 12px 0; }
+.photography-media-note h2 { margin:0 0 8px; font-size: clamp(24px, 4vw, 38px); }
+.photography-media-note p { margin:0; font-size: 16px; line-height:1.5; }
+.photograph-video { display:block; width:100%; height:auto; background:#000; }
+.photograph-media-actions { overflow-wrap:anywhere; }
+.photograph-share { border:0; background:none; padding:5px 0; color:inherit; font:inherit; text-decoration:underline; text-underline-offset:4px; cursor:pointer; }
+.photograph-share:focus-visible { outline:2px solid #fff; outline-offset:4px; }
+.photograph-share:disabled { opacity:.75; cursor:wait; }
+.photograph-share-status:not(:empty) { display:block; margin-top:6px; font-size:.9rem; }
+.photograph-prepared-download:not([hidden]) { display:block; margin-top:6px; }
+.photograph-file-note { opacity:.85; font-size:.875rem !important; }
